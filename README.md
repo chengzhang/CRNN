@@ -1,5 +1,8 @@
+
+
 # CRNN
 CRNN, with optional STN, in Tensorflow, multi-gpu supported. 
+Training scripts: `train.py` (single GPU) and `train_multi_gpus.py` (multi-GPU).
 
 # TODO
 1. test.py 
